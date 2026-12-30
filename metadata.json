@@ -1,0 +1,6 @@
+{
+  "name": "OpenWorldCity",
+  "description": "Milestone 1 third-person 3D prototype and beginner Godot 4 step-by-step workbench for a modern Indian-inspired open-world city game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
